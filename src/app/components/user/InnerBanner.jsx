@@ -14,8 +14,10 @@ export default function Banner({ title, idc, subcategory = "" }) {
     if (slug.includes("bangles")) return "/Images/bangles.webp";
     if (slug.includes("exclusive")) return "/Images/exclusivebanner.webp";
     if (slug.includes("trending")) return "/Images/trending.webp";
+    if (slug.includes("rings")) return "/Images/category/rings.webp";
 
-    return "/Images/bangles.webp";
+
+    return "/Images/category/rings.webp";
   };
 
   const bannerImage = getBannerImage();
