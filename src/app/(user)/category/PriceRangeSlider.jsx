@@ -3,13 +3,13 @@ import { useState, useRef, useEffect } from "react";
 
 export default function PriceRangeSlider({minPrice,maxPrice,handleFilter}) {
   const minGap = 10;
-//   const maxPrice = 10000;
-const pricelimit = 10000
+//   const maxPrice = 30000;
+const pricelimit = 30000
 
 
 
   const [min, setMin] = useState(minPrice || 0);
-  const [max, setMax] = useState(maxPrice || 10000);
+  const [max, setMax] = useState(maxPrice || 30000);
 
   const rangeTrackRef = useRef(null);
 
