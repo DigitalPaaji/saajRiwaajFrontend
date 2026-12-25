@@ -17,7 +17,7 @@ export default function FilterLayout() {
   const searchParams = useSearchParams();
   const page = searchParams.get("page") || 1;
   const minPrice = searchParams.get("minPrice") || 0;
-  const maxPrice = searchParams.get("maxPrice") || 10000;
+  const maxPrice = searchParams.get("maxPrice") || 30000;
   const subcategory = searchParams.get("subcategory");
   const tags = searchParams.getAll("tags");
 
